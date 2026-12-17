@@ -1,0 +1,14 @@
+{
+  "name": "zamalek-motion-project",
+  "version": "1.0.0",
+  "description": "رحلة بطولات نادي الزمالك عبر التاريخ — مشروع موشن جرافيك HTML/CSS/JS مع تصدير MP4 عبر Puppeteer وFFmpeg",
+  "private": true,
+  "main": "export.js",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "export": "node export.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

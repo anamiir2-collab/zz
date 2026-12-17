@@ -1,0 +1,16 @@
+{
+  "logo_file_svg": "assets/zamalek_official_logo.svg",
+  "logo_file_png": "assets/zamalek_official_logo.png",
+  "source": "https://www.zamaleksc.com/logo.svg",
+  "source_name": "الموقع الرسمي لنادي الزمالك (zamaleksc.com)",
+  "fetched_at": "2026-12-16",
+  "svg_viewbox": "0 0 816 1132",
+  "png_size": [
+    1009,
+    1400
+  ],
+  "sha256_svg": "f7424e0968a1539b03df7816dcb7db1e24863e16efe5fe42ef916d38bc8fd935",
+  "sha256_png": "fea47b3b40c4e4c17a81ea3d063a34334f4d071ba58e76e1acb483d12b4dcd77",
+  "modifications": "لا يوجد تعديل على الشعار: نسخة SVG أصلية كما نزّلت من الموقع الرسمي؛ نسخة PNG هي تصيير (rasterization) للملف الرسمي نفسه بأبعاد أكبر فقط دون تغيير الألوان أو النسب أو الرسم",
+  "notes": "الشعار علامة تجارية لنادي الزمالك، مستخدم هنا داخل مشروع تعريفي غير تجاري"
+}
